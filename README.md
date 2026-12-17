@@ -59,7 +59,17 @@ The following commands are:
 - 6 - Clear the interrupt
 - h - Display the menu
 
-The print command displays the values in `INT_EN_REG`, `INT_STAT_REG`, and `GEN_INT_REG`.
+The generate interrupt command writes `0x00000001` to `GEN_INT_REG`.
+
+The enable interrupt command writes `0x00000001` to `INT_EN_REG`.
+
+The disable interrupt command writes `0x00000000` to `INT_EN_REG`.
+
+The clear interrupt command writes `0x00000000` to `INT_CLR_REG`.
+
+The print command reads and displays the values in `INT_EN_REG`, `INT_STAT_REG`, and `GEN_INT_REG`.
+
+The clear interrupt command writes `0x00000001` to `INT_CLR_REG`
 
 ## Known Issues or Limitations
 
